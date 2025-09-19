@@ -13,7 +13,7 @@
 	// Generate All Possible Values for P & Q --- LOGICAL STATEMENT TABLE
 	void generateTableValues(bool p, bool q, int section, string* is_P, string* not_P, string* is_Q, string* not_Q);
 	int findEnd(int charIndex, string* text); // Helper function for generatingTableValues -- Logical Statement
-	void lineWrapper(string message, string* layOut, string exampLayOut, string*& extraSpaces, int startIndex, unsigned int allowedLength, int* totalLines, int size = 0);
+	void lineWrapper(string message, string* layOut, string exampLayOut, string*& extraSpaces, int startIndex, unsigned int allowedLength, int* totalLines, int size = 0); // Helper function to wrap lines
 	
 	// Computing Truth Values
 	bool implyOp(bool p, bool q); // Determine the statement validity : IF 'p' is true, it will imply 'q' will happen
